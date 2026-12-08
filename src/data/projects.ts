@@ -1,3 +1,4 @@
+
 export interface Project {
     id: string
     title: string
@@ -51,36 +52,46 @@ export const projects: Project[] = [
     },
     {
         id: 'encanto',
-        title: 'Restaurante Encanto Gastronomia',
-        subtitle: 'Website para o segmento gastronômico',
+        title: 'Encanto Gastronomia',
+        subtitle: 'Aplicação web de restaurante e delivery',
 
         description:
-            'Aplicação web desenvolvida para o segmento gastronômico, com foco em design, experiência do usuário e interatividade.',
+            'Aplicação web responsiva de um restaurante fictício, com sistema de delivery, carrinho de compras, checkout, pagamento simulado e área do cliente.',
 
         details:
-            'Projeto de desenvolvimento front-end que combina uma interface visual elegante com componentes modernos e animações, explorando diferentes recursos do ecossistema React.',
+            'Projeto front-end desenvolvido com React que simula uma experiência completa de restaurante digital, desde a consulta ao cardápio até a finalização e o acompanhamento de pedidos. A aplicação possui gerenciamento de estados, validação de formulários, regras de negócio, componentes reutilizáveis e persistência de dados no navegador. As operações de autenticação, pagamento e reservas são demonstrativas.',
 
         technologies: [
             'React',
             'JavaScript',
-            'CSS',
-            'Bootstrap',
+            'CSS3',
+            'React Router',
             'Ant Design',
-            'Framer Motion',
-            'React Router'
+            'LocalStorage',
+            'SessionStorage'
         ],
 
         image: '/projects/encanto.png',
-        status: 'finishing',
-        featured: false,
+        status: 'completed',
+        featured: true,
 
         github: 'https://github.com/ThaisRomero/restaurant',
+        demo: 'https://encanto-gastronomia.vercel.app/',
 
         features: [
-            'Desenvolvimento baseado em componentes',
-            'Estilização com Bootstrap',
-            'Animações e transições',
-            'Navegação entre páginas'
+            'Interface responsiva para desktop e mobile',
+            'Cardápio e catálogo de produtos por categorias',
+            'Carrinho de compras com atualização dinâmica',
+            'Checkout com validação de formulários',
+            'Simulação de diferentes formas de pagamento',
+            'Acompanhamento dinâmico de pedidos',
+            'Login e cadastro demonstrativos',
+            'Dashboard com indicadores dinâmicos',
+            'Histórico e repetição de pedidos',
+            'Gerenciamento de pratos favoritos',
+            'Controle de disponibilidade e gerenciamento de reservas',
+            'Visualização e edição do perfil',
+            'Persistência de dados no navegador'
         ]
     },
     {
